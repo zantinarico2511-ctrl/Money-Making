@@ -1,46 +1,56 @@
-# Everyday Edit — Brand Direction
+# Babel Slime — Brand Direction
 
 ## Brand identity
 
-- **Name:** Everyday Edit
-- **Positioning:** A friendly, modern discovery brand for useful everyday lifestyle and productivity finds.
-- **Audience:** International.
-- **Language:** English.
-- **Personality:** Energetic, approachable, and helpful.
+- **Name:** Babel Slime
+- **Positioning:** A faceless educational creator and creative explorer.
+- **Brand promise:** Learn. Explore. Create.
+- **Personality:** Curious, expressive, playful, intelligent, and approachable.
+- **Language:** English-first, for an international audience.
+- **Scope:** Education, technology, creative experiments, gaming, and useful discoveries. WordQuest is one project within the brand, not its only subject.
 
-## Mascot direction
+## Existing mascot — source of truth
 
-**Working concept:** An anime-inspired chibi white cat / catgirl mascot.
+The mascot already exists in the WordQuest repository at `babelSlime.html`. That repository is view-only for this work. Inspect and reference it, but do not edit, commit, or deploy changes there.
 
-Features explored:
-- White hair, cat ears, and a fluffy tail.
-- Blue eyes, with blue-and-yellow heterochromia as an alternate or preferred variation to evaluate.
-- Cozy, casual clothing with a modern streetwear influence.
-- A cute, expressive character that can function as a recognizable brand host.
+The existing character is a blue magical pixel-art slime with:
+- A tiered Babel-inspired hat.
+- Floating books and scrolls.
+- Golden runes and magical accents.
+- Expressive movement and animation states, including idle wobble, speaking/casting, bouncing, and startled motion.
 
-The concept is a working visual direction, not a finalized character specification. The exact eye design, outfit, proportions, and final reference artwork should be approved before creating a full asset set.
+Do not replace it with a cat, a generic slime, or a newly invented mascot. Do not alter its defining silhouette, hat, colors, or accessories when preparing brand assets. If an exact source asset can be reused, prefer it over a redraw.
 
-## Voice
+## Visual reference
 
-The mascot is intended to have an energetic personality. Voice may be the creator's own voice or a synthetic voice, depending on what is practical and appropriate. No final voice production workflow has been selected.
+The source artwork uses crisp pixel rendering and a palette built around:
+- Deep navy outlines and shadows: `#141f38`
+- Dark blue: `#163e69`, `#233763`
+- Blue highlights: `#35518c`
+- Gold and rune accents: `#f5bd31`, `#d99b1e`
+- Warm parchment: `#f5e8c8`
+- White highlights: `#ffffff`
 
-## Artwork workflow
+Use these as source-derived reference colors, not as permission to redesign the character. Keep the pixel edges crisp. Avoid smooth vector substitutions, generic AI character styling, or unrelated mascot accessories.
 
-Gemini was accepted as a tool for exploring mascot artwork. A generated character image was considered a satisfactory starting point, with a separate anime-fanart-style profile picture requested for brand use.
+## Voice and presentation
 
-Generated artwork should be reviewed for consistency before it is reused across profile images, pins, thumbnails, or other brand assets.
+The account is faceless. A creator voice is optional, not required. Content can use captions, screen recordings, gameplay, original visuals, demonstrations, and licensed audio. Do not make voice production a launch dependency.
 
-## Visual principles
+## Brand application
 
-- Keep the mascot recognizable across different poses and outfits.
-- Favor a cute, polished anime/chibi illustration rather than generic AI-looking character art.
-- Maintain a consistent palette and silhouette.
-- Avoid changing key facial and character features between assets.
+Use the existing mascot consistently across profile imagery, thumbnails, watermarks, and selected post graphics. Keep text readable at phone size. The mascot should support the content rather than obscure demonstrations or educational information.
 
-## Still to decide
+## Editorial series
 
-- Final mascot name.
-- Final eye treatment: blue-only or heterochromia.
-- Final outfit and color palette.
-- Whether the mascot appears in every post or only selected brand assets.
-- Final voice approach.
+- **Slime School:** explainers, concepts, vocabulary, and tutorials.
+- **Slime Discoveries:** AI tools, websites, technology, and internet discoveries.
+- **Slime Lab:** coding, pixel art, experiments, and creative builds.
+- **Slime Plays:** games, game design, and gaming discoveries.
+
+## Still to validate
+
+- Final profile and banner crops using the original mascot artwork.
+- Which platforms support the same profile image and which require different crops.
+- A small reusable set of thumbnail and watermark layouts.
+- Whether the mascot appears in every post or only in branded openings, endings, and selected overlays.
