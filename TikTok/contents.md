@@ -1,54 +1,43 @@
 # TikTok Content Inventory
 
-Use this as the working queue for TikTok videos. Statuses describe actual production progress.
-
-## Planned content pillars
-
-### Cozy Finds
-- Three small details that make a bedroom feel cozier
-- A peaceful reading corner in a few simple elements
-- Cozy room inspiration for small spaces
-
-### Cute & Affordable
-- Cute everyday accessories
-- Small finds that add personality
-- Practical essentials with a cute design
-
-### Desk & Study Setup
-- Aesthetic study desk inspiration
-- Cute stationery essentials
-- Simple study corner organization
-
-### Everyday Style
-- Easy outfit combinations
-- Cute accessories for everyday outfits
-- Simple styling ideas using wardrobe basics
-
-### Creative Discoveries
-- Unusual but useful finds
-- Simple DIY-inspired ideas
-- Creative ways to organize everyday items
+Track each video through planned, scripted, captured, edited, and published. Do not mark a video published until it is live.
 
 ## Initial production queue
 
-| Video idea | Format | Status | Notes |
-|---|---|---|---|
-| Little Things That Make a Room Feel Cozy | Short vertical video | Planned | Create original clips or properly licensed visuals |
-| Cute Little Accessories Worth Having | Short vertical video | Planned | Show details; avoid unsupported quality claims |
-| Cute Study Essentials | Short vertical video | Planned | Film stationery and demonstrate practical uses |
+| Video idea | Series | Status |
+|---|---|---|
+| What Is Babel Slime? | Brand introduction | Planned |
+| One Useful AI Tool | Slime Discoveries | Planned |
+| A Website Worth Bookmarking | Slime Discoveries | Planned |
+| How a Game Mechanic Teaches a Concept | Slime Plays / Slime School | Planned |
+| A Small Creative Experiment | Slime Lab | Planned |
 
-## Content record template
+## Recurring idea bank
 
-For each video, record:
-- Working title and caption
-- Content pillar
-- Hook and shot list/script
-- Original footage and asset sources
-- Music/audio rights
-- Commercial disclosure and affiliate details, if applicable
-- Publish date and video URL
-- Views, average watch time, completion, shares, saves, comments, profile visits, and verified conversions
+### Slime School
+- Explain a word or concept simply.
+- A quick tutorial that solves one small problem.
+- A common misconception, corrected with evidence.
 
-## Repurposing notes
+### Slime Discoveries
+- Useful AI tools and what they are good for.
+- Websites and digital resources worth exploring.
+- Technology discoveries with a quick demonstration.
 
-Adapt concepts from Pinterest and YouTube rather than reposting the exact same file. Make the video native to TikTok: strong opening, vertical framing, clear captions, meaningful motion, and a natural ending. Do not upload videos carrying another platform's watermark.
+### Slime Lab
+- Pixel-art and creative processes.
+- Coding experiments and web-project progress.
+- Occasional WordQuest development updates.
+
+### Slime Plays
+- Interesting game mechanics.
+- Indie-game discoveries.
+- How games communicate or teach ideas.
+
+## Video record template
+
+Record the hook, script, series, source links, asset rights, caption, publish date, video URL, watch time, completion, shares, saves, comments, profile visits, and verified revenue.
+
+## Publishing notes
+
+Aim for five original short videos weekly only when the workflow is sustainable. Adapt the same original idea to YouTube Shorts and Facebook Reels. Never repost watermarked exports.
