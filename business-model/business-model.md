@@ -1,8 +1,8 @@
 # Babel Slime — Business Model
 
-## 1. Audience-building content
+## 1. Editorial content and audience-building
 
-Content is the foundation of the brand. Babel Slime publishes original educational and creative material that is useful without requiring a purchase.
+Content is the foundation of the brand. Babel Slime publishes original educational and creative material that is useful without requiring a purchase or website visit.
 
 Core series:
 - Slime School
@@ -12,11 +12,25 @@ Core series:
 
 The initial priority is building a recognizable channel and learning what the audience finds valuable. Do not forecast revenue from views or followers alone.
 
-## 2. Affiliate marketing — future, eligibility-gated
+The current editorial plan does not include paid advertisements, sponsored placements, affiliate links, product pitches, or sales-driven videos.
 
-Affiliate recommendations may provide commission when a viewer purchases through a properly disclosed link.
+## 2. WordQuest as a showcase and future website destination
 
-Before joining a program, verify:
+WordQuest is one example of the creative work featured by Babel Slime. Selected behind-the-scenes footage and explainers can show its design, mechanics, learning ideas, and development process.
+
+The social content is not a public release of the game. Do not distribute builds or link to the source repository. The existing WordQuest repository remains view-only.
+
+The separate WordQuest website is the intended destination for interested viewers once it is complete, publicly accessible, and verified. Until then, keep the website as a future milestone and do not promise availability or publish an unready link.
+
+## 3. Optional future revenue models
+
+These are separate future decisions, not requirements for current content.
+
+### Affiliate marketing — future, eligibility-gated
+
+Affiliate recommendations may provide commission when a viewer purchases through a properly disclosed link. This is not part of the current editorial publishing plan.
+
+Before considering a program, verify:
 - Minimum age and identity requirements.
 - Whether applicants based in the Philippines are accepted.
 - Whether the program permits the intended social channels and content.
@@ -28,7 +42,7 @@ Before joining a program, verify:
 
 Never use another person's identity, affiliate account, or payment account to bypass eligibility restrictions.
 
-## 3. Digital products — validate demand first
+### Digital products — validate demand first
 
 Possible directions include:
 - Study and learning templates.
@@ -39,7 +53,7 @@ Possible directions include:
 
 These are ideas, not approved products. Create one small product only after audience feedback demonstrates a real need. Confirm seller eligibility, payment, tax, delivery, and age requirements before selling.
 
-## 4. Partnerships — later stage
+### Partnerships — later stage
 
 Consider collaborations only when there is a consistent body of original content and measurable audience engagement. Review deliverables, content usage rights, disclosures, payment terms, and age requirements before accepting work.
 
