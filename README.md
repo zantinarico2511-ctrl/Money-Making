@@ -1,41 +1,61 @@
 # Money-Making
 
-A working business-planning repository for **Everyday Edit**.
+A working business-planning repository for **Babel Slime**.
 
-Everyday Edit is a planned, English-language content brand based in the Philippines and aimed at an international audience. Its focus is global lifestyle and productivity discovery: helping people find useful products, ideas, and practical ways to improve everyday life.
+Babel Slime is a faceless creator brand combining education with creative exploration. It helps viewers learn something, discover something useful, or see an idea brought to life. Its subject matter can evolve; WordQuest is one featured project, not the permanent focus of the account.
 
 ## Current direction
 
-- **Brand:** Everyday Edit
-- **Audience:** International; content in English
-- **Location:** Philippines
-- **Business model:** Content publishing, affiliate marketing, and digital products
-- **Payout requirement:** GCash
+- **Brand:** Babel Slime
+- **Positioning:** Educational creator + creative explorer
+- **Audience:** International; English-language content
+- **Operating base:** Philippines
+- **Formats:** Short-form video, screen recordings, gameplay, captions, explainers, original visuals, and occasional longer tutorials
+- **Core channels:** YouTube, TikTok, Facebook
+- **Supporting channels:** Pinterest and Instagram
+- **Business model:** Audience-building first; eligible affiliate recommendations and digital products later
 - **Starting budget:** ₱0
-- **Current stage:** Preparation and research; not yet launched
+- **Payout requirement:** GCash; verify the complete compliant payout route before choosing a monetization program
+- **Current stage:** Brand and content preparation; no future approval or income is assumed
 
-## Important operating constraints
+## Brand promise
 
-- Do not spend money or subscribe to paid services during the preparation stage.
-- Do not register for, publish through, or transact with a monetization platform until its age, identity, account, and payout eligibility requirements are satisfied.
-- Do not use another person's identity, affiliate account, or payment account to bypass eligibility requirements.
+**Learn. Explore. Create.**
+
+## Content series
+
+- **Slime School:** Educational explainers, vocabulary, concepts, and practical tutorials.
+- **Slime Discoveries:** AI tools, useful websites, technology, and interesting internet discoveries.
+- **Slime Lab:** Creative experiments, coding, pixel art, web projects, and behind-the-scenes builds.
+- **Slime Plays:** Games, game mechanics, indie-game discoveries, and thoughtful gaming content.
+
+WordQuest may appear in Slime Lab or Slime Plays when relevant. It must not limit the brand to game-development content.
+
+## Operating constraints
+
+- Keep the starting budget at ₱0 and prioritize free tools.
+- Do not register for or transact with monetization services until age, identity, country, account, and payout requirements are satisfied.
+- Never use another person's identity or account to bypass eligibility rules.
 - Keep product claims accurate and disclose affiliate relationships wherever required.
-- Treat platform availability, affiliate-program acceptance, payout methods, and eligibility as items to verify before launch.
+- Do not claim that a post is published, a platform approved an account, or revenue was earned without evidence.
+- Re-check current official platform and program terms before monetization.
 
 ## Repository map
 
-- [Business overview](business-overview.md) — purpose, audience, and current status.
-- [Brand direction](brand/brand-direction.md) — identity, mascot concept, and visual direction.
-- [Business model](business-model/business-model.md) — content, affiliate, and digital-product revenue.
-- [Content strategy](content-strategy/content-strategy.md) — channels, content formats, and initial planning.
-- [Launch roadmap](launch-roadmap/launch-roadmap.md) — preparation gates and launch sequence.
-- [Operating rules](operations/operating-rules.md) — budget, compliance, and decision rules.
+- [Business overview](business-overview.md)
+- [Brand direction](brand/brand-direction.md)
+- [Business model](business-model/business-model.md)
+- [Content strategy](content-strategy/content-strategy.md)
+- [Launch roadmap](launch-roadmap/launch-roadmap.md)
+- [Operating rules](operations/operating-rules.md)
+- Platform plans and content inventories: Pinterest, YouTube, TikTok, Instagram, and Facebook.
 
 ## Status labels
 
 - **Confirmed:** explicitly selected or required.
-- **Proposed:** a working idea that still needs approval or validation.
+- **Proposed:** a working idea that still needs validation.
 - **To verify:** depends on current platform rules or external eligibility.
-- **Not started:** no completed implementation or launch is claimed.
+- **Blocked:** cannot proceed until a requirement is met.
+- **Complete:** finished and checked.
 
 This repository is a planning document, not evidence that accounts have been approved, content has been published, or revenue has been earned.
