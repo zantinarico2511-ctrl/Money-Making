@@ -1,19 +1,19 @@
-# Everyday Edit — Operating Rules
+# Babel Slime — Operating Rules
 
 ## Budget
 
 The current starting budget is **₱0**.
 
-- Prefer free tools and free workflows.
+- Prefer free tools and organic workflows.
 - Do not incur subscriptions or paid commitments during preparation.
 - Do not assume future revenue will cover current costs.
-- Record any future expense before committing to it.
+- Record and approve any future expense before committing to it.
 
 ## Account and payout integrity
 
-GCash is the required payout method for the intended business model.
-
 Before opening or using a monetization account, check the platform's current requirements for age, identity, country, account ownership, and payout.
+
+GCash is the intended payout method. Verify the complete official payout route before treating a program as suitable.
 
 Never:
 - Misstate identity, age, residence, or account ownership.
@@ -21,23 +21,30 @@ Never:
 - Use another person's affiliate account as a substitute for an eligible account.
 - Route earnings through another person's payment account to evade platform rules.
 
-If a platform cannot support the required compliant account and payout arrangement, it is not ready to use.
+If a platform cannot support a compliant account and payout arrangement, it is not ready to use.
+
+## Brand and project boundaries
+
+- Babel Slime is broader than WordQuest.
+- WordQuest is view-only during this planning work. Its existing mascot and artwork may be inspected as references, but the repository must not be modified.
+- The Money-Making repository is the editable home for creator-brand and business plans.
+- Do not replace the existing Babel Slime mascot with an unrelated character.
 
 ## Content integrity
 
-- Verify factual claims before publication.
-- Do not invent product tests, testimonials, ratings, or results.
-- Clearly identify affiliate relationships.
-- Use original, licensed, or otherwise permitted images and assets.
+- Verify factual and technical claims before publication.
+- Do not invent product tests, testimonials, ratings, statistics, or results.
+- Distinguish personal experience from research.
+- Clearly identify affiliate and sponsored relationships.
+- Use original, licensed, or otherwise permitted images, video, and audio.
 - Respect platform policies and intellectual-property rights.
+- Do not claim drafts are published or that revenue has been earned without evidence.
 
 ## Research records
 
-Keep a source or evidence note for material product claims, specifications, pricing, and availability. Date information that may change.
+Keep source notes for material factual claims, product specifications, pricing, and availability. Date information that may change.
 
-## Decision status
-
-Use these labels in planning documents:
+## Decision labels
 
 - **Confirmed:** explicitly decided.
 - **Proposed:** an idea to evaluate.
