@@ -1,48 +1,44 @@
 # Instagram Content Inventory
 
-Track planned, drafted, created, and published posts here. Update statuses only when the work is actually complete.
+Track planned, drafted, created, and published posts. Update statuses only when the work is actually complete.
 
-## Planned content pillars
+## Planned content by series
 
-### Cozy Finds
-- Little things that make a room feel cozy
-- A cozy corner for slow days
-- Small decor details that make a difference
+### Slime School
+- One concept explained in a simple carousel.
+- A short vocabulary or learning tip.
+- A mini tutorial with clear steps.
 
-### Cute & Affordable
-- Cute little accessories worth having
-- Affordable everyday essentials
-- Small finds that add personality
+### Slime Discoveries
+- A useful website with a short walkthrough.
+- An AI tool explained with its limitations.
+- A small collection of digital resources.
 
-### Desk & Study Setup
-- Aesthetic study desk ideas
-- Cute study essentials
-- Simple study corner ideas for better focus
+### Slime Lab
+- Pixel-art or creative process carousel.
+- Behind-the-scenes project Reel.
+- A small coding or design experiment.
 
-### Everyday Style
-- Simple everyday outfit inspiration
-- Cute accessories that elevate basic outfits
-- Versatile wardrobe basics
-
-### Creative Discoveries
-- Interesting everyday objects
-- Simple creative projects
-- Ideas worth saving for later
+### Slime Plays
+- A game mechanic explained visually.
+- An indie-game discovery.
+- A short lesson learned from game design.
 
 ## Initial production queue
 
-| Content idea | Format | Status | Notes |
-|---|---|---|---|
-| Little Things That Make a Room Feel Cozy | Carousel | Planned | Adapt from Pinterest Cozy Finds concept |
-| Cute Little Accessories Worth Having | Reel | Planned | Use original footage or licensed product visuals |
-| Aesthetic Study Desk Ideas | Carousel | Planned | Adapt from Pinterest Desk & Study Setup concept |
+| Content idea | Format | Status |
+|---|---|---|
+| What Is Babel Slime? | Carousel or Reel | Planned |
+| One Useful AI Tool | Reel | Planned |
+| A Website Worth Bookmarking | Carousel | Planned |
+| A Small Creative Experiment | Reel | Planned |
 
 ## Content record template
 
 For each post, record:
 - Final title or opening text
-- Content pillar and format
-- Caption and hashtags
+- Series and format
+- Caption
 - Image/video assets and source rights
 - Affiliate or partnership disclosure, if applicable
 - Publish date and post URL
@@ -50,4 +46,4 @@ For each post, record:
 
 ## Repurposing notes
 
-Adapt the underlying idea to Instagram's format. A carousel should provide a useful sequence; a Reel should contain meaningful movement, demonstration, or narration. Avoid simply reposting a watermarked video from another platform.
+Adapt the underlying idea to Instagram's format. A carousel should provide a useful sequence; a Reel should contain meaningful motion, demonstration, explanation, or process footage. Do not simply repost a watermarked video from another platform.
