@@ -1,52 +1,63 @@
-# Everyday Edit — Business Model
+# Babel Slime — Business Model
 
-## Revenue structure
+## 1. Audience-building content
 
-The selected business direction has three parts:
+Content is the foundation of the brand. Babel Slime publishes original educational and creative material that is useful without requiring a purchase.
 
-### 1. Content
+Core series:
+- Slime School
+- Slime Discoveries
+- Slime Lab
+- Slime Plays
 
-Content is the audience-building foundation. It should provide useful discoveries, practical explanations, comparisons, and curated ideas in the lifestyle and productivity space.
+The initial priority is building a recognizable channel and learning what the audience finds valuable. Do not forecast revenue from views or followers alone.
 
-Content should remain valuable even when no affiliate link is present.
+## 2. Affiliate marketing — future, eligibility-gated
 
-### 2. Affiliate marketing
+Affiliate recommendations may provide commission when a viewer purchases through a properly disclosed link.
 
-Affiliate marketing may provide commission when an audience member purchases through a properly disclosed affiliate link.
-
-Before joining any program, verify:
+Before joining a program, verify:
 - Minimum age and identity requirements.
 - Whether applicants based in the Philippines are accepted.
-- Whether the program permits the intended content channels and promotional methods.
+- Whether the program permits the intended social channels and content.
 - Available payout methods and minimum payout thresholds.
-- Whether GCash is supported directly or through an officially supported payout provider.
-- Commission rules, attribution windows, returns, and prohibited claims.
+- Whether the complete payout route officially supports the required GCash destination.
+- Commission rules, attribution, returns, disclosure requirements, and prohibited claims.
 
-**Hard requirement:** GCash is the intended payout method. A program should not be treated as suitable until its payout route is confirmed to meet this requirement.
+**Payout requirement:** GCash is the intended payout method. A program is not suitable until the complete official payout route is confirmed. Do not assume an intermediary supports GCash without checking its current terms.
 
-Do not use another person's identity or affiliate account to get around eligibility restrictions.
+Never use another person's identity, affiliate account, or payment account to bypass eligibility restrictions.
 
-### 3. Digital products
+## 3. Digital products — validate demand first
 
-Digital products are a planned additional revenue stream. Possible formats should be selected only after identifying a real audience need and confirming that the product can be created and delivered using free resources.
+Possible directions include:
+- Study and learning templates.
+- Digital checklists and planners.
+- Original educational resources.
+- Creative project templates or guides.
+- Pixel-art or game-development resources, if audience interest supports them.
 
-No specific digital product has been finalized. Do not present a product idea as approved or available for sale until it has been designed, tested, and reviewed.
+These are ideas, not approved products. Create one small product only after audience feedback demonstrates a real need. Confirm seller eligibility, payment, tax, delivery, and age requirements before selling.
+
+## 4. Partnerships — later stage
+
+Consider collaborations only when there is a consistent body of original content and measurable audience engagement. Review deliverables, content usage rights, disclosures, payment terms, and age requirements before accepting work.
 
 ## Financial constraints
 
 - **Starting budget:** ₱0.
-- Use free tools during preparation.
-- Do not buy subscriptions, inventory, ads, domains, or other paid services as part of the current plan.
-- Do not forecast income without validated traffic, conversion, commission, and payout data.
+- Use free tools and organic distribution during preparation.
+- Do not buy subscriptions, ads, inventory, domains, or other paid services without an approved budget.
+- Do not assume future revenue will cover current costs.
+- Do not forecast income without verified traffic, conversion, commission, and payout data.
 
 ## Monetization gate
 
-Monetization can begin only after all of the following are true:
+Proceed only when:
+1. The relevant platform and program accept the account holder under current rules.
+2. Identity and account information can be supplied truthfully.
+3. The planned promotional channels are permitted.
+4. The official payout route meets the GCash requirement.
+5. Disclosure, advertising, tax, and program terms are understood.
 
-1. The relevant platform and program accept the account holder under their current eligibility rules.
-2. Identity and account details can be supplied truthfully.
-3. The intended promotional channels are permitted.
-4. The payout method is officially supported and compatible with the GCash requirement.
-5. The program's terms and disclosure rules are understood.
-
-Until then, the work remains preparation, research, and content development—not active affiliate monetization.
+The creator's 18th birthday on January 25, 2027 is a planning milestone, not automatic approval. Check each platform's current rules independently.
