@@ -12,15 +12,15 @@ This roadmap separates brand preparation, audience growth, eligibility checks, a
 - [x] Set the starting budget to ₱0.
 - [ ] Finalize reusable profile, banner, thumbnail, and watermark crops from the existing mascot.
 - [ ] Finalize platform bios and account descriptions.
-- [ ] Set up a simple content and analytics tracker.
+- [x] Set up a simple content and analytics tracker in the first-week launch kit.
 
 ## Phase 2 — Content preparation
 
-- [ ] Prepare the first five short-video scripts.
+- [x] Prepare the first five short-video scripts in [the first-week launch kit](../launch-kit/first-week-launch-kit.md).
 - [ ] Capture original screen recordings, gameplay, demonstrations, or creative footage.
-- [ ] Create a reusable vertical video editing template.
-- [ ] Prepare captions and platform-specific descriptions.
-- [ ] Fact-check each topic and document visual/audio rights.
+- [ ] Create a reusable vertical video editing template in an editing application.
+- [ ] Prepare final captions and platform-specific descriptions.
+- [ ] Fact-check each topic and document visual/audio rights before recording and publishing.
 - [ ] Prepare a small backlog before committing to the five-video weekly target.
 - [ ] Adapt selected content for Pinterest and Instagram without creating an unsustainable workload.
 
