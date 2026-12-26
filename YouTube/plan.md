@@ -1,85 +1,77 @@
-# YouTube Monetization & Growth Plan
+# YouTube — Babel Slime Growth Plan
 
 ## Purpose
 
-Use YouTube to build a searchable video library for Babel Slime, with Shorts for discovery and longer videos only when a topic benefits from a fuller explanation.
+Build a searchable video library for Babel Slime. Use Shorts for discovery and longer videos when a subject needs a fuller explanation or demonstration.
 
 ## Brand direction
 
 - Brand: Babel Slime
-- Tone: curious, useful, cozy, playful, and honest.
-- Visual identity: consistent typography, colors, and recognizable branding.
-- Content should be original or properly licensed. Do not re-upload other creators' videos.
+- Promise: Learn. Explore. Create.
+- Positioning: faceless education + creative exploration.
+- Use the existing WordQuest mascot as the visual source reference; do not redesign it.
+- Keep content original, accurate, accessible, and useful without a purchase.
 
-## Content pillars
+## Content series
 
-1. Cozy finds and room inspiration
-2. Cute, affordable everyday discoveries
-3. Desk and study setups
-4. Everyday style and accessories
-5. Creative discoveries, simple DIYs, and useful ideas
+1. **Slime School:** short lessons, explainers, vocabulary, and tutorials.
+2. **Slime Discoveries:** AI tools, useful websites, technology, and internet discoveries.
+3. **Slime Lab:** coding, pixel art, creative experiments, web projects, and process videos.
+4. **Slime Plays:** gaming discoveries, game mechanics, indie games, and thoughtful gameplay.
+
+WordQuest development is one possible Slime Lab subject, not the channel's only topic.
 
 ## Formats
 
-- YouTube Shorts: concise demonstrations, lists, comparisons, mini-guides, and visual inspiration.
-- Long-form videos: themed roundups, tutorials, honest reviews, and step-by-step guides when there is enough substance.
-- Community posts: questions, polls, and follow-ups when the channel has access to those features.
+- Shorts: 15–40-second explainers, demonstrations, lists, discoveries, and mini-guides when the topic allows.
+- Long-form: tutorials, experiments, project walkthroughs, and deeper explainers when there is enough substance.
+- Community posts: questions, polls, and follow-ups when available.
+
+## Working weekly rhythm
+
+- Monday: Slime School
+- Tuesday: Slime Discoveries
+- Wednesday: Slime Lab
+- Thursday: Slime Plays
+- Friday: Slime School or Slime Lab
+
+Target five original short videos weekly after a sustainable workflow is established. Adapt each video for the platform; do not upload watermarked copies from another service.
+
+## Growth workflow
+
+1. Select a clear audience question or discovery.
+2. Write a hook and concise outline.
+3. Capture original screen recordings, gameplay, demonstrations, or create visuals.
+4. Add readable captions and accessible pacing.
+5. Check factual claims, copyright, audio rights, links, and disclosures.
+6. Publish with an accurate title and description.
+7. Review retention, returning viewers, search terms, and subscriber growth.
 
 ## Monetization roadmap
 
-### Phase 1 — Build a useful channel
-
-- Complete channel branding and About section.
-- Publish original Shorts consistently at a manageable pace.
-- Develop repeatable series rather than unrelated one-off uploads.
-- Use accurate titles, descriptions, captions, and thumbnails.
-- Review audience retention, returning viewers, search terms, and subscriber growth.
+### Phase 1 — Build the channel
+Complete branding, publish useful original Shorts, develop repeatable series, and review analytics.
 
 ### Phase 2 — Affiliate links
-
-- Research programs that accept Philippine publishers.
-- Verify age, identity, country, disclosure, and payout requirements before applying.
-- Never misrepresent age or use another person's identity as a substitute for the actual account holder.
-- Place relevant links in permitted locations and clearly disclose commissions or other material connections.
-- Do not claim to have tested a product unless it was actually tested.
+Research programs open to eligible Philippine publishers. Verify age, identity, country, disclosure, channel, and payout requirements. Confirm the complete official payout route meets the GCash requirement before applying.
 
 ### Phase 3 — Digital products
-
-Potential products to validate:
-- Printable planners and checklists
-- Desk organization templates
-- Digital wallpapers
-- Simple guides or curated resource lists
-
-Create products only after viewers show demand. Confirm legal seller, payment, tax, and age requirements first.
+Potential products include study resources, checklists, creative templates, and project guides. Validate demand and seller/payment eligibility first.
 
 ### Phase 4 — YouTube-native monetization
+Ads, memberships, shopping, and other features are future possibilities, not guaranteed income. Check current official YouTube Partner Program and feature requirements for the Philippines, including age and guardian/payment requirements.
 
-Treat ad revenue, memberships, shopping, and other native features as later possibilities, not guaranteed income. Check the current official YouTube Partner Program and feature eligibility requirements for the Philippines, including age and guardian/payment requirements, before planning around them.
-
-### Phase 5 — Sponsorships
-
-Consider sponsorships only when audience fit and engagement justify them. Review contracts, usage rights, disclosure obligations, payment terms, and age requirements with a parent/legal guardian as needed.
-
-## Production workflow
-
-1. Choose one audience question or content idea.
-2. Write a short hook and useful outline.
-3. Gather or create original visuals and verify rights.
-4. Record or edit the video; add readable captions.
-5. Check claims, music rights, links, and disclosures.
-6. Publish with an accurate title and description.
-7. Review retention and engagement; improve the next video.
+### Phase 5 — Partnerships
+Consider sponsorships only when audience fit and engagement justify them. Review contracts, usage rights, disclosure, payment, and age requirements.
 
 ## Operating rules
 
-- Starting budget: ₱0; use organic production and free editing tools.
-- Use only original, licensed, or platform-authorized audio and visuals.
+- Starting budget: ₱0.
+- Use original, licensed, or platform-authorized audio and visuals.
 - Avoid repetitive, mass-produced, misleading, or low-value uploads.
 - Do not buy subscribers, views, or comments.
-- Do not assume platform monetization is available until eligibility is confirmed.
-- Re-check official policies because requirements can change.
+- Do not assume monetization is available until eligibility is confirmed.
 
 ## Metrics
 
-Track uploads, views, viewed-versus-swiped-away rate for Shorts, average view duration, retention, returning viewers, subscribers, link clicks, and verified revenue.
+Track uploads, views, viewed-versus-swiped-away rate, average view duration, retention, returning viewers, subscribers gained, link clicks, and verified revenue.
