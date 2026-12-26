@@ -1,55 +1,56 @@
 # YouTube Content Inventory
 
-Track planned, drafted, filmed, edited, and published videos here. Do not mark a video published until it is live.
+Track each video through planned, scripted, captured, edited, scheduled, and published. Do not mark a video published until it is live.
 
-## Planned series
+## Series and planned ideas
 
-### Cozy Finds
-- Small details that make a room feel cozy
-- Three cozy corner ideas for small spaces
-- Simple room refresh ideas without a full makeover
+### Slime School
+- Explain one unfamiliar word or concept in under a minute.
+- A simple explanation of how AI works.
+- A practical mini lesson that viewers can apply.
+- Explain a game or technology concept in plain language.
 
-### Cute & Affordable
-- Cute everyday accessories
-- Small practical finds that add personality
-- Budget-friendly essentials worth comparing
+### Slime Discoveries
+- One useful AI tool and what it actually does.
+- A website worth bookmarking, with a real demonstration.
+- A useful online resource or technology discovery.
+- A quick comparison of two tools, with limitations stated.
 
-### Desk & Study Setup
-- Aesthetic study desk inspiration
-- Cute study essentials
-- Simple ways to organize a study corner
+### Slime Lab
+- A small creative or coding experiment.
+- A pixel-art process or visual breakdown.
+- A short web-project progress update.
+- One WordQuest development detail as an occasional project feature.
 
-### Everyday Style
-- Easy everyday outfit combinations
-- Accessories that change a simple outfit
-- Building a small, versatile wardrobe
-
-### Creative Discoveries
-- Unusual but useful everyday finds
-- Simple creative projects
-- Ideas worth saving and trying
+### Slime Plays
+- An interesting indie-game mechanic.
+- How a game teaches a concept.
+- A thoughtful gameplay discovery.
 
 ## Initial production queue
 
-| Video idea | Format | Status | Notes |
-|---|---|---|---|
-| Little Things That Make a Room Feel Cozy | Short | Planned | Adapt from Pinterest Cozy Finds concept |
-| Cute Little Accessories Worth Having | Short | Planned | Original footage or properly licensed product visuals |
-| Aesthetic Study Desk Ideas | Short | Planned | Adapt from Pinterest Desk & Study Setup concept |
+| Video idea | Format | Status |
+|---|---|---|
+| What Is Babel Slime? | Short | Planned |
+| One Useful AI Tool | Short | Planned |
+| A Website Worth Bookmarking | Short | Planned |
+| How a Game Mechanic Teaches a Concept | Short | Planned |
+| A Small Creative Experiment | Short | Planned |
 
 ## Content record template
 
 For every video, record:
-- Working title and final title
-- Series or content pillar
-- Format and target duration
+- Working and final title
+- Series
+- Audience question or value
 - Hook and outline/script
+- Target duration
 - Footage, image, and audio sources with usage rights
 - Thumbnail and description
 - Affiliate links and disclosure, if applicable
 - Publish date and video URL
 - Views, retention, watch time, subscribers gained, clicks, and verified revenue
 
-## Repurposing notes
+## Repurposing
 
-A Pinterest idea can become a Short, but do not simply export a static Pin as a video and call it original video content. Add meaningful motion, narration, demonstration, explanation, or original footage. Adapt titles, pacing, captions, and calls to action for YouTube.
+Adapt each original video for TikTok and Facebook Reels. Do not simply export a static Pin as a video or repost a watermarked video. Pinterest and Instagram adaptations should add platform-appropriate value.
