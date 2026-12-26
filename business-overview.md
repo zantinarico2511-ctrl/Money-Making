@@ -2,11 +2,9 @@
 
 ## 1. Concept
 
-Babel Slime is a faceless educational and creative-exploration creator brand. Its content makes learning approachable while encouraging curiosity about technology, games, creative work, and useful discoveries.
+Babel Slime is a faceless educational and creative-exploration creator brand. Its content makes learning approachable while encouraging curiosity about technology, games, creative work, and interesting discoveries.
 
-The brand is intentionally broader than any one project. WordQuest is one possible recurring subject, alongside other tools, experiments, explainers, games, and creative projects.
-
-The intended audience is international. Content is planned in English, with the business operated from the Philippines.
+The brand is intentionally broader than any one project. WordQuest is one recurring showcase example, alongside other tools, experiments, explainers, games, and creative projects.
 
 ## 2. Brand promise
 
@@ -19,7 +17,7 @@ A viewer should leave with a useful fact, a new discovery, a clearer understandi
 - **Geography:** International.
 - **Language:** English.
 - **Format:** Faceless short-form video first; longer tutorials or explainers when a topic needs depth.
-- **Interests:** Education, AI and technology, useful websites, gaming, game design, creative experiments, coding, and digital art.
+- **Interests:** Education, AI and technology, game design, creative experiments, coding, and digital art.
 - **Audience need:** Clear, engaging explanations and discoveries without exaggerated claims or unnecessary complexity.
 
 Specific demographic segments have not been finalized.
@@ -27,19 +25,34 @@ Specific demographic segments have not been finalized.
 ## 4. Content series
 
 1. **Slime School:** Educational explainers, vocabulary, concepts, and tutorials.
-2. **Slime Discoveries:** AI tools, websites, technology, and interesting internet finds.
+2. **Slime Discoveries:** Interesting ideas, technology, and internet discoveries.
 3. **Slime Lab:** Coding, pixel art, creative experiments, web projects, and process videos.
-4. **Slime Plays:** Gaming discoveries, game mechanics, indie games, and thoughtful gameplay content.
+4. **Slime Plays:** Gaming discoveries, game mechanics, and thoughtful gameplay content.
 
-## 5. Business model
+## 5. WordQuest showcase strategy
 
-1. Publish useful, original content and build an audience.
-2. Study audience response and improve recurring series.
-3. Consider affiliate recommendations only when a relevant program accepts the account and its terms, age, identity, country, and payout rules are satisfied.
-4. Develop digital products only after audience demand is demonstrated.
-5. Consider partnerships only when the audience fit and legal/account requirements are clear.
+Use selected material from the existing WordQuest project to create engaging behind-the-scenes videos and explainers. Examples may include vocabulary-to-gameplay ideas, visual design, game feedback, world-building, and verified development progress.
 
-## 6. Current status
+The purpose is to build curiosity and demonstrate creative work—not to publish or distribute WordQuest as a game through social platforms. The WordQuest repository remains view-only. Do not direct viewers to the repository or release game builds.
+
+The intended audience path is:
+1. Discover Babel Slime through a useful or interesting post.
+2. Become curious through selected WordQuest examples.
+3. Follow the project's progress through occasional behind-the-scenes content.
+4. Visit the separate WordQuest website after it is complete, publicly accessible, and verified.
+
+The website is a future destination, not a current link or an excuse for sales-style content. Do not promise a launch date before it is confirmed.
+
+## 6. Business model
+
+1. Publish useful, original editorial content and build an audience.
+2. Use selected projects such as WordQuest as examples that make the content distinctive.
+3. Direct interested viewers to the separate WordQuest website only after it is ready.
+4. Consider future monetization separately, only when audience needs and all legal, platform, identity, age, and payout requirements are understood.
+
+No paid advertisements, sponsored placements, affiliate links, or sales pitches are part of the current publishing plan.
+
+## 7. Current status
 
 | Area | Status |
 |---|---|
@@ -49,16 +62,18 @@ Specific demographic segments have not been finalized.
 | English-language content | Current plan |
 | Philippines-based operation | Confirmed |
 | Existing WordQuest mascot | Source reference; do not redesign |
+| WordQuest repository | View-only; showcase examples only |
 | Core short-video channels | YouTube, TikTok, Facebook |
 | Supporting channels | Pinterest and Instagram |
 | Starting budget | ₱0 |
-| Monetization eligibility and payout route | To verify before applying |
+| Separate WordQuest website | Future destination; readiness not assumed |
+| Monetization eligibility and payout route | To verify before any future application |
 | Publishing and revenue | Do not assume; record only when confirmed |
 
-## 7. Preparation milestone
+## 8. Preparation milestone
 
 The current preparation goal is to build the brand, create a repeatable content workflow, and grow an audience before the creator turns 18 on **January 25, 2027**. This date is a planning checkpoint, not a guarantee of platform approval or monetization eligibility.
 
-## 8. Success criteria
+## 9. Success criteria
 
-Early progress is measured by a coherent brand, useful original posts, consistent publishing, audience retention, saves, shares, comments, and returning viewers—not assumed income.
+Early progress is measured by a coherent brand, useful original posts, consistent publishing, audience retention, saves, shares, meaningful comments, and returning viewers. Later, website visits can help measure whether the WordQuest showcases are creating genuine project interest. Do not assume income.
