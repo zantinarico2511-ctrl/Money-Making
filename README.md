@@ -46,6 +46,7 @@ WordQuest may appear in Slime Lab or Slime Plays when relevant. It must not limi
 - [Brand direction](brand/brand-direction.md)
 - [Business model](business-model/business-model.md)
 - [Content strategy](content-strategy/content-strategy.md)
+- [First-week launch kit and five video scripts](launch-kit/first-week-launch-kit.md)
 - [Launch roadmap](launch-roadmap/launch-roadmap.md)
 - [Operating rules](operations/operating-rules.md)
 - Platform plans and content inventories: Pinterest, YouTube, TikTok, Instagram, and Facebook.
