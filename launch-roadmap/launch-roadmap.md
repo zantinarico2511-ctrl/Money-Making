@@ -1,6 +1,6 @@
 # Babel Slime — Launch Roadmap
 
-This roadmap separates brand preparation, audience growth, eligibility checks, and monetization. No account approval, publication, or income is assumed.
+This roadmap separates brand preparation, editorial publishing, the WordQuest website milestone, audience growth, eligibility checks, and any later monetization. No account approval, publication, website launch, or income is assumed.
 
 ## Phase 1 — Brand foundation
 
@@ -8,7 +8,7 @@ This roadmap separates brand preparation, audience growth, eligibility checks, a
 - [x] Confirm educational content + creative exploration as the positioning.
 - [x] Confirm the account is faceless.
 - [x] Identify the existing WordQuest mascot source.
-- [x] Set WordQuest as view-only; use its mascot as a reference without editing that repository.
+- [x] Set WordQuest as view-only; use selected existing material as showcase examples without editing that repository.
 - [x] Set the starting budget to ₱0.
 - [ ] Finalize reusable profile, banner, thumbnail, and watermark crops from the existing mascot.
 - [ ] Finalize platform bios and account descriptions.
@@ -17,6 +17,9 @@ This roadmap separates brand preparation, audience growth, eligibility checks, a
 ## Phase 2 — Content preparation
 
 - [x] Prepare the first five short-video scripts in [the first-week launch kit](../launch-kit/first-week-launch-kit.md).
+- [x] Set the editorial direction: showcase WordQuest as an example; do not publish or distribute the game.
+- [x] Define the future audience path from short-form content to the separate WordQuest website.
+- [ ] Confirm which repository visuals and clips are appropriate for public display.
 - [ ] Capture original screen recordings, gameplay, demonstrations, or creative footage.
 - [ ] Create a reusable vertical video editing template in an editing application.
 - [ ] Prepare final captions and platform-specific descriptions.
@@ -24,11 +27,11 @@ This roadmap separates brand preparation, audience growth, eligibility checks, a
 - [ ] Prepare a small backlog before committing to the five-video weekly target.
 - [ ] Adapt selected content for Pinterest and Instagram without creating an unsustainable workload.
 
-## Phase 3 — Audience growth
+## Phase 3 — Editorial publishing and audience growth
 
 Working weekly rhythm:
 - Monday: Slime School
-- Tuesday: Slime Discoveries
+- Tuesday: Slime Lab
 - Wednesday: Slime Lab
 - Thursday: Slime Plays
 - Friday: Slime School or Slime Lab
@@ -38,9 +41,26 @@ Working weekly rhythm:
 - [ ] Reply to genuine audience questions.
 - [ ] Review retention, saves, shares, comments, and returning viewers weekly.
 - [ ] Refine the content mix using actual performance, not guesses.
-- [ ] Build audience before prioritizing monetization.
+- [ ] Build genuine audience interest before prioritizing monetization.
 
-## Phase 4 — Eligibility and monetization readiness
+Current editorial restrictions:
+- No paid advertisements, sponsored placements, affiliate links, or sales pitches in the current content plan.
+- Do not turn WordQuest showcase videos into download promotions.
+- Do not link viewers to the repository or distribute the game.
+- Keep videos useful and interesting even if a viewer never visits the website.
+
+## Phase 4 — WordQuest website readiness and audience destination
+
+- [ ] Finish the separate WordQuest website.
+- [ ] Verify that the website is publicly accessible and works on desktop and mobile.
+- [ ] Check that the website's content, project status, and available features are accurate.
+- [ ] Confirm that the website is the intended public destination; keep the source repository separate.
+- [ ] Only after readiness is verified, add the website to relevant profile links and selected video descriptions.
+- [ ] Introduce the website to viewers as the place to explore the project; do not promise unavailable features or a release date.
+
+The website is a destination for interested viewers, not a reason to make every post feel like an advertisement. No website link should be published before the site is ready.
+
+## Phase 5 — Eligibility and monetization readiness
 
 The creator's 18th birthday on **January 25, 2027** is a planning checkpoint, not an automatic eligibility or approval event.
 
@@ -54,22 +74,16 @@ The creator's 18th birthday on **January 25, 2027** is a planning checkpoint, no
 
 Never bypass restrictions using another person's identity, affiliate account, or payment account.
 
-## Phase 5 — Affiliate recommendations
+## Phase 6 — Optional future revenue models
 
-- [ ] Shortlist programs that accept eligible Philippine publishers.
-- [ ] Verify terms, commission, attribution, returns, and payout.
-- [ ] Recommend only products genuinely relevant to a post.
-- [ ] Disclose affiliate relationships clearly.
-- [ ] Record actual clicks, conversions, commissions, and payouts.
+These are separate future business decisions, not current editorial requirements.
 
-## Phase 6 — Digital products and partnerships
-
-- [ ] Identify repeated audience needs from comments and analytics.
-- [ ] Validate one small product idea before creating it.
-- [ ] Confirm seller, payment, delivery, tax, and age requirements.
-- [ ] Consider brand partnerships only when audience fit and engagement justify them.
+- [ ] Consider affiliate recommendations only if they genuinely serve audience needs and all eligibility, disclosure, and payout requirements are met.
+- [ ] Identify repeated audience needs before developing any digital product.
+- [ ] Confirm seller, payment, delivery, tax, and age requirements before selling.
+- [ ] Consider partnerships only when audience fit and engagement justify them.
 - [ ] Review contracts, content rights, disclosures, and payment terms before accepting work.
 
 ## Launch definition
 
-Audience-building begins when original content is actually published. Affiliate monetization is active only when a program has approved the account and compliant links are in use. A plan, draft, view, or click is not proof of revenue.
+Audience-building begins when original content is actually published. The WordQuest website becomes a public destination only after its readiness is verified. Any later affiliate or partnership activity is separate and begins only when the account is eligible and the relationship is properly disclosed. A plan, draft, view, or click is not proof of revenue.
