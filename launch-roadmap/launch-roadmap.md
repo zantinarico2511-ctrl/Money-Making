@@ -1,64 +1,75 @@
-# Everyday Edit — Launch Roadmap
+# Babel Slime — Launch Roadmap
 
-This roadmap separates preparation from public launch and monetization. No account approval, publication, or revenue is assumed.
+This roadmap separates brand preparation, audience growth, eligibility checks, and monetization. No account approval, publication, or income is assumed.
 
-## Phase 1 — Foundation
+## Phase 1 — Brand foundation
 
-- [x] Choose the Everyday Edit brand direction.
-- [x] Select an international audience.
-- [x] Select English as the content language.
-- [x] Choose the Philippines as the operating base.
+- [x] Confirm Babel Slime as the creator brand.
+- [x] Confirm educational content + creative exploration as the positioning.
+- [x] Confirm the account is faceless.
+- [x] Identify the existing WordQuest mascot source.
+- [x] Set WordQuest as view-only; use its mascot as a reference without editing that repository.
 - [x] Set the starting budget to ₱0.
-- [x] Choose content, affiliate marketing, and digital products as the business direction.
-- [x] Set GCash as the required payout method.
-- [ ] Finalize the brand positioning and content pillars.
-- [ ] Approve the mascot design and profile artwork.
-- [ ] Define the first content batch.
+- [ ] Finalize reusable profile, banner, thumbnail, and watermark crops from the existing mascot.
+- [ ] Finalize platform bios and account descriptions.
+- [ ] Set up a simple content and analytics tracker.
 
-## Phase 2 — Research and preparation
+## Phase 2 — Content preparation
 
-- [ ] Review the proposed 30 product candidates.
-- [ ] Verify product information using reliable sources.
-- [ ] Review and select from the proposed 14 Pinterest concepts.
-- [ ] Create original visual templates using free tools.
-- [ ] Draft and fact-check initial content.
-- [ ] Identify suitable affiliate programs without registering prematurely.
-- [ ] Check each program's current age, identity, country, channel, and payout requirements.
-- [ ] Verify whether the payout route supports GCash under the program's official terms.
+- [ ] Prepare the first five short-video scripts.
+- [ ] Capture original screen recordings, gameplay, demonstrations, or creative footage.
+- [ ] Create a reusable vertical video editing template.
+- [ ] Prepare captions and platform-specific descriptions.
+- [ ] Fact-check each topic and document visual/audio rights.
+- [ ] Prepare a small backlog before committing to the five-video weekly target.
+- [ ] Adapt selected content for Pinterest and Instagram without creating an unsustainable workload.
 
-## Phase 3 — Eligibility and launch readiness
+## Phase 3 — Audience growth
 
-This phase is a gate, not a promise of approval.
+Working weekly rhythm:
+- Monday: Slime School
+- Tuesday: Slime Discoveries
+- Wednesday: Slime Lab
+- Thursday: Slime Plays
+- Friday: Slime School or Slime Lab
 
-- [ ] Confirm that the account holder meets the current eligibility requirements.
-- [ ] Confirm that account registration can be completed using truthful information.
-- [ ] Confirm that the platform permits the planned promotional activity.
-- [ ] Confirm the official payout route meets the GCash requirement.
-- [ ] Review affiliate disclosure and advertising requirements.
-- [ ] Prepare a sustainable content workflow.
+- [ ] Publish original videos consistently on TikTok, YouTube Shorts, and Facebook Reels when each account is ready.
+- [ ] Adapt content for supporting platforms.
+- [ ] Reply to genuine audience questions.
+- [ ] Review retention, saves, shares, comments, and returning viewers weekly.
+- [ ] Refine the content mix using actual performance, not guesses.
+- [ ] Build audience before prioritizing monetization.
 
-Do not bypass restrictions using another person's identity, affiliate account, or payment account.
+## Phase 4 — Eligibility and monetization readiness
 
-## Phase 4 — Launch
+The creator's 18th birthday on **January 25, 2027** is a planning checkpoint, not an automatic eligibility or approval event.
 
-Begin only after the relevant platform and account requirements are satisfied.
+- [ ] Check each platform's current age and account requirements.
+- [ ] Check country availability and identity requirements for each program.
+- [ ] Verify whether the intended account can legally and truthfully apply.
+- [ ] Confirm whether the program permits the planned channels and content.
+- [ ] Verify the complete official payout route meets the GCash requirement.
+- [ ] Review affiliate disclosures, advertising rules, and tax obligations.
+- [ ] Apply only when every requirement is satisfied.
 
-- [ ] Publish the approved initial content batch.
-- [ ] Add affiliate links only after program approval and only where relevant.
-- [ ] Include clear disclosures.
-- [ ] Monitor reach, engagement, clicks, and other available metrics.
-- [ ] Record actual commissions and payouts only when they occur.
-- [ ] Review what performs well and refine the content plan.
+Never bypass restrictions using another person's identity, affiliate account, or payment account.
 
-## Phase 5 — Digital products
+## Phase 5 — Affiliate recommendations
 
-- [ ] Identify a repeated audience need from content and audience feedback.
-- [ ] Select one product concept.
-- [ ] Create and test it using available free resources.
-- [ ] Check delivery, support, and platform requirements.
-- [ ] Set a price only after understanding costs and audience value.
-- [ ] Publish only when the required account and payment arrangements are eligible.
+- [ ] Shortlist programs that accept eligible Philippine publishers.
+- [ ] Verify terms, commission, attribution, returns, and payout.
+- [ ] Recommend only products genuinely relevant to a post.
+- [ ] Disclose affiliate relationships clearly.
+- [ ] Record actual clicks, conversions, commissions, and payouts.
+
+## Phase 6 — Digital products and partnerships
+
+- [ ] Identify repeated audience needs from comments and analytics.
+- [ ] Validate one small product idea before creating it.
+- [ ] Confirm seller, payment, delivery, tax, and age requirements.
+- [ ] Consider brand partnerships only when audience fit and engagement justify them.
+- [ ] Review contracts, content rights, disclosures, and payment terms before accepting work.
 
 ## Launch definition
 
-The business is considered launched only when content is actually published through an eligible account. Affiliate monetization is considered active only when an affiliate program has approved the account and links are being used in compliance with its terms.
+Audience-building begins when original content is actually published. Affiliate monetization is active only when a program has approved the account and compliant links are in use. A plan, draft, view, or click is not proof of revenue.
